@@ -56,6 +56,8 @@
 
 [Homemade soft pretzels](bakery/pretzels.md)
 
+[Нарезной батон](bakery/nareznoi_baton.md)
+
 ## Напитки
 
 [Квас](drinks/kvass.md)
